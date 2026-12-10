@@ -108,3 +108,11 @@ Muestra la alerta en el mapa
 
 Permite dar seguimiento del incidente   
 image_a04f21.png
+
+# INTEGRANTES
+- DENILSON PINO LLANTO 
+- GILBERT ATOCCSA OSCCO
+- DIANA LUZ FERNANDEZ RAMOS
+
+
+
